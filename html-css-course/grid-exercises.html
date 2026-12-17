@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Grid Exercise</title>
+    <style>
+      .grid{
+        display: grid;
+        grid-template-columns: 200px 75px;
+      }
+      .griddy{
+        display: grid;
+        margin-top: 20px;
+        grid-template-columns: 50px 1fr 75px;
+      }
+      .griddyz{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        margin-top: 20px;
+        row-gap: 10px;
+        column-gap: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grid">
+      <div style="background-color: lightblue;">div1</div>
+      <div style="background-color: lightcoral;">div2</div>
+    </div>
+
+
+ <div class="griddy">
+      <div style="background-color: lightblue;">div1</div>
+      <div style="background-color: lightcoral;">div2</div>
+      <div style="background-color: lightgreen;">div3</div>
+    </div>
+
+<div class="griddyz">
+      <div style="background-color: lightblue;">div1</div>
+      <div style="background-color: lightcoral;">div2</div>
+      <div style="background-color: lightgreen;">div3</div>
+      <div style="background-color: lightpink;">div4</div>
+      <div style="background-color: darkblue;">div5</div>
+      <div style="background-color: darkcyan;">div6</div>
+      <div style="background-color: darkgoldenrod;">div7</div>
+      <div style="background-color: darkkhaki;">div8</div>
+</div>
+  </body>
+</html>

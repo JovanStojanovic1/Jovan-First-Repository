@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Position Absolute Challenging
+    </title>
+    <style>
+      .sale{
+        position: absolute;
+        background-color: black;
+        color: white;
+        right: 0;
+        top: 10px;
+        font-size: 20px;
+        font-family: Arial;
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-top: 5px;
+        padding-bottom: 5px;
+      }
+      .add-to-cart-button{
+        position: absolute;
+        bottom: 55px;
+        right: 139px;
+      }
+      .button{
+         border-style: solid;
+        border-width: 2px;
+        border-color: black;
+        background-color: white;
+        color: Black;
+        font-family: Arial;
+        font-size: 18px;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 14px;
+        padding-top: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.15s;
+      }
+      .button:hover{
+        opacity: 0.8;
+      }
+      .button:active{
+        opacity: 0.5;
+      }
+      .opacity{
+        position: absolute;
+        height: 150px;
+        bottom: 0;
+        right: 0;
+        left: 0;
+        background-color: rgba(255, 255, 255, 0.8);
+        opacity: 0;
+        transition: 0.3s;
+      }
+      .opacity:hover{
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="position-container" style="display: inline-block; position: relative; ">
+    <img src="/challenging-exercises/17919415082c2fb179c50c4fc045d0d984f9e78632_thumbnail_405x552.avif" style="">
+    <div class="sale">
+      20% OFF
+    </div>
+    <div class="opacity">
+<div class="add-to-cart-button">
+      <button class="button">
+      Add to Cart
+      </button>
+    </div>
+    </div>
+    </div>
+    </div>
+  </body>
+</html>

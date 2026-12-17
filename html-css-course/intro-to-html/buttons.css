@@ -1,0 +1,76 @@
+
+  .subscribe-button {
+    background-color: rgb(209, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: opacity 0.15s;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+   
+
+
+  }
+ .subscribe-button:hover{
+  opacity: 0.8;
+
+ }
+
+ .subscribe-button:active{
+opacity: 0.5;
+
+ }
+  .Join-button {
+    background-color: white;
+    border-color: rgb(6, 95, 212);
+    border-style: solid;
+    border-width: 1px;
+    color: rgb(38, 116, 219);
+    border-radius: 2px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: background-color 0.15s,
+    color 0.15s;
+    padding-bottom: 9px;
+    padding-top: 9px;
+    padding-left: 15px;
+    padding-right: 15px;
+   
+  }
+
+  .Join-button:hover{
+background-color:rgb(6, 95, 212) ;
+color: white;
+
+
+  }
+  .Join-button:active{
+    opacity: 0.7;
+  }
+   .Tweet-button {
+    background-color: rgb(29, 155, 240);
+    border-color: rgb(255, 255, 255) ;
+    border-style: solid;
+    color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+    font-size: 15px;
+    transition: box-shadow 0.15s;
+    padding-bottom: 7px;
+    padding-top: 7px;
+    padding-left: 16px;
+    padding-right: 16px;
+    line-height: 22.5px;
+   
+
+   
+  }
+  .Tweet-button:hover {
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+  }
